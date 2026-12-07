@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found — Adama Njie</title>
+<link rel="stylesheet" href="/adama-portfolio/assets/styles.css">
+<style>
+  body { display: grid; place-items: center; min-height: 100vh; text-align: center; }
+  .nf { padding: 40px 24px; max-width: 46ch; }
+  .nf h1 { font-size: clamp(2rem, 6vw, 3.2rem); margin-bottom: 16px; }
+  .nf p { color: var(--ink-soft); margin-bottom: 28px; }
+  .code { font-family: var(--mono); font-size: 12px; letter-spacing: .16em;
+          text-transform: uppercase; color: var(--accent-2); margin-bottom: 18px; }
+</style>
+</head>
+<body>
+  <main class="nf">
+    <p class="code">Error 404</p>
+    <h1>This page doesn't exist.</h1>
+    <p>The link may be out of date, or the page may have moved.</p>
+    <a class="btn btn-primary" href="/adama-portfolio/">Back to the portfolio</a>
+  </main>
+  <script>document.documentElement.setAttribute('data-theme',
+    window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# OS / editor cruft
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/
+
+# Sciebo / ownCloud sync artefacts
+*.sync-conflict-*
+.owncloudsync.log
+._sync_*.db*
